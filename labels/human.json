@@ -1,0 +1,194 @@
+{
+ "emanual-emanual_430::openai/gpt-5-nano": {
+  "verdict": "FAIL",
+  "category": "wrong",
+  "ts": "2026-12-02T16:50:38",
+  "adjudicated": true
+ },
+ "emanual-emanual_405::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:27:04"
+ },
+ "emanual-emanual_101::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:58:23"
+ },
+ "emanual-emanual_599::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:06:54"
+ },
+ "emanual-emanual_50::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:00:20"
+ },
+ "techqa-techqa_DEV_Q134::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-01T19:38:24"
+ },
+ "emanual-emanual_359::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:50:30"
+ },
+ "emanual-emanual_645::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:51:16"
+ },
+ "emanual-emanual_599::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:51:33"
+ },
+ "techqa-techqa_DEV_Q277::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:56:08"
+ },
+ "techqa-techqa_DEV_Q044::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:56:52"
+ },
+ "emanual-emanual_305::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:58:02"
+ },
+ "emanual-emanual_333::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T15:59:51"
+ },
+ "emanual-emanual_145::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:07:43"
+ },
+ "techqa-techqa_DEV_Q015::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:09:05"
+ },
+ "emanual-emanual_577::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:09:37"
+ },
+ "emanual-emanual_548::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:10:07"
+ },
+ "emanual-emanual_390::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:14:19"
+ },
+ "emanual-emanual_300::openai/gpt-5-mini": {
+  "verdict": "FAIL",
+  "category": "incomplete",
+  "ts": "2026-12-02T16:53:22",
+  "adjudicated": true
+ },
+ "techqa-techqa_DEV_Q060::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:16:25"
+ },
+ "emanual-emanual_300::openai/gpt-5-nano": {
+  "verdict": "FAIL",
+  "category": "incomplete",
+  "ts": "2026-12-02T16:52:01",
+  "adjudicated": true
+ },
+ "emanual-emanual_4::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:18:21"
+ },
+ "emanual-emanual_257::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:51:00",
+  "adjudicated": true
+ },
+ "emanual-emanual_513::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:20:41"
+ },
+ "emanual-emanual_645::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:22:31"
+ },
+ "techqa-techqa_DEV_Q154::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:23:21"
+ },
+ "emanual-emanual_470::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:51:43",
+  "adjudicated": true
+ },
+ "emanual-emanual_257::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:25:09"
+ },
+ "techqa-techqa_DEV_Q147::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:26:02"
+ },
+ "emanual-emanual_359::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:26:23"
+ },
+ "emanual-emanual_577::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:26:44"
+ },
+ "techqa-techqa_DEV_Q058::google/gemini-3.5-flash-lite": {
+  "verdict": "FAIL",
+  "category": "false_refusal",
+  "ts": "2026-12-02T16:52:50",
+  "adjudicated": true
+ },
+ "emanual-emanual_558::openai/gpt-5-nano": {
+  "verdict": "FAIL",
+  "category": "hallucination",
+  "ts": "2026-12-02T16:53:17",
+  "adjudicated": true
+ },
+ "emanual-emanual_14::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:28:09"
+ },
+ "emanual-emanual_305::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:28:55"
+ },
+ "emanual-emanual_188::openai/gpt-5-mini": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:29:21"
+ },
+ "emanual-emanual_405::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-02T16:29:31"
+ }
+}

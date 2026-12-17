@@ -1,0 +1,102 @@
+{
+ "emanual-emanual_85::openai/gpt-6-luna": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T13:19:54"
+ },
+ "emanual-emanual_176::google/gemma-4-31b-it": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T13:20:41"
+ },
+ "emanual-emanual_282::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T13:30:53"
+ },
+ "emanual-emanual_82::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T14:28:36"
+ },
+ "emanual-emanual_59::google/gemini-3.5-flash-lite": {
+  "verdict": "FAIL",
+  "category": "wrong",
+  "ts": "2026-12-03T14:32:18"
+ },
+ "emanual-emanual_590::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T14:43:10"
+ },
+ "emanual-emanual_237::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T14:43:27"
+ },
+ "emanual-emanual_276::openai/gpt-5-nano": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T14:43:39"
+ },
+ "emanual-emanual_465::openai/gpt-5-nano": {
+  "verdict": "FAIL",
+  "category": "hallucination",
+  "ts": "2026-12-03T15:06:43"
+ },
+ "emanual-emanual_618::openai/gpt-5-mini": {
+  "verdict": "FAIL",
+  "category": "incomplete",
+  "ts": "2026-12-03T15:07:52"
+ },
+ "emanual-emanual_191::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:08:49"
+ },
+ "emanual-emanual_132::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:09:39"
+ },
+ "emanual-emanual_529::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:09:47"
+ },
+ "emanual-emanual_631::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:09:54"
+ },
+ "emanual-emanual_490::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:10:04"
+ },
+ "emanual-emanual_98::anthropic/claude-haiku-5.5": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:10:17"
+ },
+ "emanual-emanual_442::openai/gpt-6.1-terra": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:10:27"
+ },
+ "emanual-emanual_229::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:10:58"
+ },
+ "emanual-emanual_426::google/gemini-3.5-flash-lite": {
+  "verdict": "PASS",
+  "category": "none",
+  "ts": "2026-12-03T15:16:28"
+ },
+ "emanual-emanual_478::openai/gpt-6-luna": {
+  "verdict": "FAIL",
+  "category": "false_refusal",
+  "ts": "2026-12-03T15:17:16"
+ }
+}
