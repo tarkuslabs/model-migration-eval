@@ -1,6 +1,6 @@
-# gpt-5-mini replacement eval: 8 models on a RAG support bot
+# gpt-5-mini, gpt-4o-mini and gpt-4.1-mini replacement eval: 10 models on a RAG support bot
 
-OpenAI retired `gpt-5-mini` and `gpt-5-nano` on December 11, 2026. This repo holds a small eval of what to switch a support bot to, with everything needed to re-run it: code, prompts, every model answer (two runs each) and every judge verdict.
+OpenAI retired `gpt-5-mini` and `gpt-5-nano` on December 11, 2026. `gpt-4o-mini` and `gpt-4.1-mini` follow on January 14, 2027. This repo holds a small eval of what to switch a support bot to, with everything needed to re-run it: code, prompts, every model answer (two runs each) and every judge verdict.
 
 **Write-up:** [tarkuslabs.com/report](https://tarkuslabs.com/report) (also in [REPORT.md](REPORT.md)).
 
@@ -13,11 +13,15 @@ OpenAI retired `gpt-5-mini` and `gpt-5-nano` on December 11, 2026. This repo hol
 | claude-haiku-5.5 | 94% (88–97) | 92% | 0.30 | +2 (−4 to +8) |
 | gpt-6-luna | 94% (88–97) | 93% | 0.12 | +2 (−3 to +7) |
 | gpt-5-mini *(retired, baseline)* | 90% (83–94) | 93% | 1.46 | — |
+| gpt-4.1-mini *(until Jan 14)* | 86% (78–91) | 85% | 0.40 | −6 (−12 to 0) |
 | gemini-3.5-flash-lite | 83% (74–89) | 83% | 0.41 | −8 (−16 to −2) |
 | gemma-4-31b-it | 83% (74–89) | 86% | 0.10 | −7 (−14 to 0) |
+| gpt-4o-mini *(until Jan 14)* | 76% (67–83) | 83% | 0.14 | −12 (−20 to −5) |
 | gpt-5-nano *(retired)* | 74% (65–82) | 82% | 0.55 | −14 (−20 to −8) |
 
 Differences are paired over questions with both runs pooled (bootstrap CI). Between two identical runs, 3–24 of 100 verdicts flipped per model, so a single run of 100 questions can't separate models that are a few points apart.
+
+For the January 14 shutdown, OpenAI's named replacement is `gpt-6-luna`. On these questions it scored +14 points against gpt-4o-mini (+7 to +21) and +8 against gpt-4.1-mini (+2 to +14). To compare against one of them: `python report.py --baseline openai/gpt-4o-mini`.
 
 ## Setup
 

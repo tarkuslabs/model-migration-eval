@@ -1,10 +1,35 @@
 # gpt-5-mini was retired on December 11. We tested 6 replacements on a support bot.
 
-*Tarkus Labs · data from 2026-12-02, repeat runs 2026-12-09, DeepSeek added 2026-12-15*
+*Tarkus Labs · data from 2026-12-02, repeat runs 2026-12-09, DeepSeek added 2026-12-15, gpt-4o-mini and gpt-4.1-mini added 2026-12-23*
 
 OpenAI retired `gpt-5`, `gpt-5-mini` and `gpt-5-nano` on **December 11, 2026**. If your support bot or RAG feature ran on mini or nano, it now runs on something else — the model you picked, a fallback, or a provider default. The price list won't tell you whether its answers got worse.
 
 We ran the same retrieval-augmented support task through the two now-retired models and six candidates, then graded every answer with a calibrated LLM judge.
+
+## Update, December 23: gpt-4o-mini and gpt-4.1-mini shut down on January 14
+
+OpenAI [shuts down](https://developers.openai.com/api/docs/deprecations) `gpt-4o`, `gpt-4o-mini`, `gpt-4.1` and `gpt-4.1-mini` in the API on **January 14, 2027** and names `gpt-6-luna` as the replacement for all four. We ran the two mini models through the same test: same 100 questions, prompt and judge, two runs each.
+
+| Model | Run 1 (95% CI) | Run 2 | Verdicts that flipped | $ per 1,000 questions |
+|---|---|---|---|---|
+| gpt-4o-mini *(until Jan 14)* | 76% (67–83) | 83% | 21 | 0.14 |
+| gpt-4.1-mini *(until Jan 14)* | 86% (78–91) | 85% | 15 | 0.40 |
+| **gpt-6-luna** *(official replacement)* | 94% (88–97) | 93% | 5 | 0.12 |
+| **deepseek-v4.1-flash** (open weights) | 96% (90–98) | 97% | 7 | 0.09 |
+
+| Move | Difference, both runs (95% CI) | Broke / fixed, repeated in both runs |
+|---|---|---|
+| gpt-4o-mini → gpt-6-luna | +14 points (+7 to +21) | 1 / 9 |
+| gpt-4.1-mini → gpt-6-luna | +8 points (+2 to +14) | 1 / 4 |
+| gpt-4o-mini → deepseek-v4.1-flash | +17 points (+11 to +24) | 0 / 8 |
+| gpt-4.1-mini → deepseek-v4.1-flash | +11 points (+5 to +17) | 0 / 6 |
+
+- **On this task the official replacement is better and cheaper than both.** It still broke one question that both old models answered well twice: how to enter Ambient mode, where luna described a button the manual excerpt never names.
+- **One run would have misled you.** gpt-4o-mini went from 76% to 83% with nothing changed.
+- **Save your old answers before January 14.** After the shutdown you can't create the baseline.
+- We did not test the full-size gpt-4o and gpt-4.1. Answers from the two new models were graded by the judge only, without a human check.
+
+The rest of this report covers the original eight models, with gpt-5-mini as the baseline.
 
 ## TL;DR
 
@@ -97,7 +122,7 @@ The kind of failure matters as much as the rate: an incomplete answer annoys a c
 - **Judge calibration.** A human labeled a stratified sample of 100 answers blind (model names hidden): every case where two judges disagreed plus a random sample of agreements, reweighted back to the full set. Blind agreement with the judge: **75%** (weighted). After a review round where the human saw the judge's argument and re-checked the documents, they accepted the judge's verdict in all 7 disputed cases — but a review round inflates agreement. So we ran a **second blind check on 20 fresh answers** (questions never seen in calibration; judge FAILs oversampled, then reweighted): **94% weighted agreement**. Every answer the judge passed, the human passed too (12/12). Of the answers the judge failed, the human confirmed 4 of 8; on re-reading, one more was a real error the human had missed (an instruction to press the wrong button), and three were borderline ("say *High Contrast*" vs the manual's "*High Contrast on*"; a refusal to a vaguely worded question; a troubleshooting answer that skipped one branch). **The judge errs toward strictness**: pass rates in this report are, if anything, slightly conservative, and rankings don't depend on it. The second check was labeled from a machine translation into the labeler's native language, with UI names kept in English and the original one keystroke away.
 - **Statistics.** 95% Wilson intervals for pass rates; paired regressions/fixes against mini on the same questions; two-sided sign test.
 - **Repeat runs.** Every model answered all 100 questions a second time and was graded again, to measure run-to-run noise. "Repeated in both runs" means the same verdict in both runs of both models; differences averaged over both runs get a 95% paired bootstrap interval over questions. The judge also re-graded mini's original answers to separate judge noise from model noise.
-- **Cost.** Grading 1,000 answers cost ~$5. Whole study incl. generation, repeat runs for every model and calibration: about $13.
+- **Cost.** Grading 1,000 answers cost ~$5. Whole study incl. generation, repeat runs for every model and calibration: about $15.
 
 ## Limitations
 
@@ -117,6 +142,6 @@ The kind of failure matters as much as the rate: an incomplete answer annoys a c
 
 The same applies to the next model change, whichever it is.
 
-Code, prompts, all 2,300 answers (incl. repeat runs) and judge verdicts: this repository.
+Code, prompts, all 2,700 answers (incl. repeat runs) and judge verdicts: this repository.
 
 **Want this run on your own questions?** Send 50–200 real questions and get a migration report in 3 business days: [tarkuslabs.com](https://tarkuslabs.com/#reserve).
